@@ -31,6 +31,12 @@ open "./休息提醒.app"
 open -a "./休息提醒.app" --args --test-break 10
 ```
 
-## 给其他用户
+## 下载安装
 
-本项目只提供源码。克隆后在终端运行 `./build.sh` 即可生成本机的 `休息提醒.app`（需要 Apple Command Line Tools：`xcode-select --install`）。应用为本地自签名，从网上下载的成品首次打开需要右键选择“打开”。
+在本仓库的 Releases 页面下载 `休息提醒.zip`，解压后得到 `休息提醒.app`。应用为本地自签名，首次打开需要右键点击选择“打开”，再在弹窗里确认；若仍被拦截，到“系统设置 → 隐私与安全性”点“仍要打开”。
+
+也可以自行编译：克隆仓库后运行 `./build.sh`（需要 Apple Command Line Tools：`xcode-select --install`）。
+
+## 许可证
+
+MIT，详见 LICENSE。
